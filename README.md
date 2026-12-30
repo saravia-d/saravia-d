@@ -1,4 +1,6 @@
 
+![Knowledge Atlas](atlas.png)
+
 <div align="center">
 
 # Darien Saravia
@@ -43,5 +45,3 @@ A growing collection of academic and independent projects.
 
 </div>
 
-
-![Knowledge Atlas](atlas.png)
