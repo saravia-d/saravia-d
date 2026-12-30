@@ -42,3 +42,6 @@ A growing collection of academic and independent projects.
 *There is always more to discover.*
 
 </div>
+
+
+![Knowledge Atlas](atlas.png)
