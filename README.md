@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**saravia-d/saravia-d** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Darien Saravia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+*Software · Systems · Security*
+
+Computer Engineering student at PUCP, Peru.
+
+</div>
+
+---
+
+## About
+
+I'm a computer engineering student interested in software
+development, computer systems and cybersecurity.
+
+## Fields of Exploration
+
+| Field | Current focus |
+| :--- | :--- |
+| Software Engineering | C++ and object-oriented programming |
+| Computer Science | Algorithms and data structures |
+| Cybersecurity | Defensive security fundamentals |
+| Research | Technical exploration and experimentation |
+
+## Selected Work
+
+A growing collection of academic and independent projects.
+
+## Currently Learning
+
+- Java and object-oriented programming
+- Git and version control
+- Computer security fundamentals
+
+---
+
+<div align="center">
+
+*There is always more to discover.*
+
+</div>
