@@ -1,46 +1,39 @@
 <div align="center">
 
-![Knowledge Atlas — celestial chart](atlas.png)
+<img width="100%" src="assets/orbital-header.svg" alt="Darien Saravia — Informatics engineering at PUCP. Software, systems and security.">
 
-# Darien Saravia
+<br>
 
-**Software · Systems · Security**
-
-Informatics Engineering student at PUCP · Lima, Peru
+[![C++](https://img.shields.io/badge/C%2B%2B-Programming-405F91?style=flat-square&logo=cplusplus&logoColor=white)](https://github.com/saravia-d?tab=repositories)
+[![PUCP](https://img.shields.io/badge/PUCP-Informatics%20Engineering-626782?style=flat-square)](https://www.pucp.edu.pe/)
+[![GitHub](https://img.shields.io/badge/GitHub-Repositories-30363D?style=flat-square&logo=github)](https://github.com/saravia-d?tab=repositories)
 
 </div>
 
-I study how software is built, how systems behave, and how they can be made more secure. My current focus is strengthening my programming foundations while exploring defensive cybersecurity.
+## About me
 
-I'm open to internships in software development, computer systems and cybersecurity.
+I'm Darien, an Informatics Engineering student at PUCP. Right now, I'm working on my foundations in programming and algorithms, learning how to design better software, and exploring cybersecurity.
+
+I'm interested in how systems work, especially the problems that appear when they don't.
+
+**Open to pre-professional internships** in software development, systems and cybersecurity.
+
+## Languages & tools
+
+<img src="https://skillicons.dev/icons?i=cpp,git,github,clion&theme=dark" alt="C++, Git, GitHub and CLion">
+
+Currently learning Java and object-oriented programming.
 
 ## Selected work
 
-| Project | Description | Area |
-| :--- | :--- | :--- |
-| [RACBI — 2026](https://github.com/saravia-d/RACBI-PROJECT---2026-1) | Academic application prototype related to phytoremediation. | Applied technology |
-| [Programming Techniques](https://github.com/saravia-d/PROGRAMMING_TECHNIQUES_26_2) | Repository for my PUCP programming coursework. | C++ foundations |
-
-[Explore all repositories →](https://github.com/saravia-d?tab=repositories)
+| Repository | Description |
+| :--- | :--- |
+| [RACBI](https://github.com/saravia-d/RACBI-PROJECT---2026-1) | Academic application prototype related to phytoremediation. |
+| [Programming Techniques](https://github.com/saravia-d/PROGRAMMING_TECHNIQUES_26_2) | PUCP programming coursework and C++ foundations. |
 
 ## Knowledge atlas
 
-A map of what I have studied, what I am learning and where I want to go next.
+- **Foundations:** C++, algorithms, data structures and discrete mathematics.
+- **Current focus:** Java, object-oriented programming and Git.
+- **Next areas:** computer systems, networking and defensive security.
 
-![Learning map: C++, algorithms, Java and OOP, systems, cybersecurity and research](assets/knowledge-map.svg)
-
-| Foundation | Current exploration |
-| :--- | :--- |
-| C++ · Modular programming · Data structures | Java and object-oriented programming |
-| Algorithms · Discrete mathematics | Git, GitHub and software development workflows |
-| Computing fundamentals | Defensive cybersecurity |
-
-## Field notes
-
-I use this space to document projects, experiments and lessons learned as my engineering education evolves.
-
-<div align="center">
-
-<sub>Knowledge Atlas · An evolving record of my education and work.</sub>
-
-</div>
