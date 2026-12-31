@@ -28,6 +28,7 @@ Currently learning Java and object-oriented programming.
 
 | Repository | Description |
 | :--- | :--- |
+| [Sentinel](https://github.com/saravia-d/sentinel) | C++17 defensive security event analyzer with optimized log correlation, detection rules, reporting, tests and a reproducible benchmark. |
 | [Retomar](https://github.com/saravia-d/retomar) | Java 21 / Fabric mod that helps resume crafting tasks in local Minecraft worlds. Includes a reproducible evaluation toolkit. |
 | [Busca Apuntes](https://github.com/saravia-d/busca-apuntes-cpp) | C++20 local full-text search engine for study notes, with inverted indexing, tests and a benchmark. |
 | [RACBI](https://github.com/saravia-d/RACBI-PROJECT---2026-1) | Academic application prototype related to phytoremediation. |
